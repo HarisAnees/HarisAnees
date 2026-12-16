@@ -13,25 +13,26 @@
 
 # Hi 👋, I'm Haris Anees
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=28&pause=1200&color=00C2FF&center=true&vCenter=true&width=900&lines=Cybersecurity+Student;PHP+Developer;Backend+Developer;Secure+Coding+Enthusiast;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=28&pause=1200&color=00C2FF&center=true&vCenter=true&width=900&lines=Cybersecurity;PHP+Developer;Backend+Developer;Secure+Coding+Enthusiast;Always+Learning+New+Technologies" />
 
-### 🔐 Cybersecurity Student | 💻 PHP Developer | 🚀 Backend Developer
+### 🔐 Web Application Security | 💻 Full-Stack Web Development
 
-Passionate about building secure, scalable web applications and continuously learning modern technologies.
+Building functional web applications with a security-first mindset.
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
+I'm a Cybersecurity graduate with a strong interest in web development and application security. I enjoy building responsive web interfaces, developing backend functionality, and applying security principles throughout the application development process.
 
-- 🎓 **Bachelor in Cybersecurity**
-- 💻 **PHP Backend Developer**
-- 🔐 **Passionate about Secure Web Applications**
-- 🌱 **Currently improving:** Laravel & Advanced PHP
-- 🛠 **Love solving:** Backend problems & System Architecture
-- 📚 **Learning:** Something new every day
-- ⚡ **Fun fact:** I speak in code more than I speak in English
+My goal is to combine software development skills with cybersecurity knowledge to build reliable, maintainable, and secure web applications.
+- 🎓 Education: Bachelor's in Cybersecurity
+- 💻 Development: Frontend and Backend Web Development
+- 🔐 Security Focus: Web Application Security and Secure Coding
+- 🌱 Currently Improving: React.js, Laravel, ASP.NET Core and Application Security
+- 🛡️ Security Interests: Authentication, Authorization, API Security, Access Control and OWASP Top 10
+- 🚀 Approach: Learn, Build, Test and Secure
 
 ---
 
